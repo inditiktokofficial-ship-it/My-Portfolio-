@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lead Growth Marketing | B2B Lead Generation & Digital Marketing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .gold-gradient {
+            background: linear-gradient(135deg, #BF953F, #FCF6BA, #B38728, #FBF5B7, #AA771C);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .bg-gold-metallic {
+            background: linear-gradient(135deg, #D4AF37 0%, #C5A028 100%);
+        }
+
+        .hero-pattern {
+            background-color: #ffffff;
+            background-image: radial-gradient(#d4af3722 0.5px, transparent 0.5px), radial-gradient(#d4af3722 0.5px, #ffffff 0.5px);
+            background-size: 20px 20px;
+            background-position: 0 0, 10px 10px;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(212, 175, 55, 0.5);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .loader {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #B38728;
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            animation: spin 1s linear infinite;
+            display: inline-block;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .ai-result-box {
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="text-slate-800 bg-slate-50">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-2">
+                    <img src="1773481818908.jpg" alt="Lead Growth Marketing Logo" class="h-12 w-auto">
+                    <span class="font-bold text-xl tracking-tight hidden md:block">
+                        Lead Growth <span class="text-[#B38728]">Marketing</span>
+                    </span>
+                </div>
+                <div id="nav-menu" class="hidden md:flex space-x-8 font-medium text-slate-600">
+                    <a href="#services" class="hover:text-[#B38728] transition">Services</a>
+                    <a href="#ai-labs" class="text-indigo-600 font-semibold hover:text-indigo-800 transition flex items-center gap-1">✨ AI Labs</a>
+                    <a href="#process" class="hover:text-[#B38728] transition">Process</a>
+                    <a href="#contact" class="bg-gold-metallic text-white px-6 py-2 rounded-full hover:shadow-lg transition text-center">Get Started</a>
+                </div>
+                <button class="md:hidden text-slate-600 p-2" id="mobile-menu-btn">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 hero-pattern overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-4xl mx-auto">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 leading-tight mb-6">
+                    Generate Qualified Leads & <br/>
+                    <span class="gold-gradient">Scale Your Sales Pipeline</span>
+                </h1>
+                <p class="text-lg md:text-xl text-slate-600 mb-10 leading-relaxed">
+                    We help B2B startups, SaaS, and service-based companies connect with decision-makers through data-driven outbound marketing and ✨ AI-optimized outreach.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#contact" class="bg-slate-900 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-slate-800 transition flex items-center justify-center gap-2">
+                        Schedule a Free Strategy Call
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#ai-labs" class="bg-indigo-50 text-indigo-700 border border-indigo-200 px-8 py-4 rounded-lg font-bold text-lg hover:bg-indigo-100 transition flex items-center justify-center gap-2">
+                        Try AI Labs ✨
+                    </a>
+                </div>
+                
+                <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-slate-100 pt-12">
+                    <div>
+                        <div class="text-3xl font-bold text-slate-900">95%</div>
+                        <div class="text-sm text-slate-500 uppercase tracking-widest mt-1">Inbox Placement</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-slate-900">500k+</div>
+                        <div class="text-sm text-slate-500 uppercase tracking-widest mt-1">Prospects Built</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-slate-900">10x</div>
+                        <div class="text-sm text-slate-500 uppercase tracking-widest mt-1">Pipeline Growth</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-slate-900">✨</div>
+                        <div class="text-sm text-slate-500 uppercase tracking-widest mt-1">AI-Powered</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Labs Section -->
+    <section id="ai-labs" class="py-24 bg-indigo-50/50 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="bg-indigo-100 text-indigo-700 px-4 py-1.5 rounded-full text-xs font-bold tracking-wider uppercase mb-4 inline-block">Free Marketing Tools</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Lead Growth ✨ AI Labs</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">Experience our data-driven approach instantly. Use our AI-powered tools to generate growth assets for your business.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Cold Email Tool -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-indigo-100 flex flex-col h-full">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-indigo-600 text-white rounded-lg flex items-center justify-center">
+                            <i data-lucide="mail" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Cold Email Drafter</h3>
+                    </div>
+                    <div class="space-y-4 flex-grow">
+                        <input type="text" id="email-target" placeholder="Target Audience (e.g. CEO of SaaS)" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 transition text-sm">
+                        <textarea id="email-offer" rows="3" placeholder="Your Unique Offer (e.g. Free SEO Audit)" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 transition text-sm"></textarea>
+                        <button onclick="handleAIRequest('email')" id="btn-email" class="w-full bg-slate-900 text-white py-3 rounded-xl font-bold hover:bg-slate-800 transition flex items-center justify-center gap-2">
+                            Generate Script ✨
+                        </button>
+                    </div>
+                    <div id="email-result" class="ai-result-box hidden mt-6 p-4 bg-slate-50 rounded-xl border border-slate-200 text-sm text-slate-700 whitespace-pre-wrap max-h-60 overflow-y-auto"></div>
+                </div>
+
+                <!-- LinkedIn Optimizer Tool -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-indigo-100 flex flex-col h-full">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-blue-600 text-white rounded-lg flex items-center justify-center">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Profile Optimizer</h3>
+                    </div>
+                    <div class="space-y-4 flex-grow">
+                        <input type="text" id="li-role" placeholder="Current Role/Title" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 transition text-sm">
+                        <textarea id="li-context" rows="3" placeholder="Describe your expertise..." class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 transition text-sm"></textarea>
+                        <button onclick="handleAIRequest('linkedin')" id="btn-linkedin" class="w-full bg-slate-900 text-white py-3 rounded-xl font-bold hover:bg-slate-800 transition flex items-center justify-center gap-2">
+                            Optimize Profile ✨
+                        </button>
+                    </div>
+                    <div id="linkedin-result" class="ai-result-box hidden mt-6 p-4 bg-slate-50 rounded-xl border border-slate-200 text-sm text-slate-700 whitespace-pre-wrap max-h-60 overflow-y-auto"></div>
+                </div>
+
+                <!-- Strategy Audit Tool -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-indigo-100 flex flex-col h-full">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-gold-metallic text-white rounded-lg flex items-center justify-center">
+                            <i data-lucide="bar-chart-3" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Growth Audit</h3>
+                    </div>
+                    <div class="space-y-4 flex-grow">
+                        <input type="text" id="strat-biz" placeholder="Business Niche (e.g. Fintech)" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 transition text-sm">
+                        <input type="text" id="strat-comp" placeholder="Main Competitor (optional)" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 transition text-sm">
+                        <button onclick="handleAIRequest('strategy')" id="btn-strategy" class="w-full bg-slate-900 text-white py-3 rounded-xl font-bold hover:bg-slate-800 transition flex items-center justify-center gap-2">
+                            Get Audit ✨
+                        </button>
+                    </div>
+                    <div id="strategy-result" class="ai-result-box hidden mt-6 p-4 bg-slate-50 rounded-xl border border-slate-200 text-sm text-slate-700 whitespace-pre-wrap max-h-60 overflow-y-auto"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Core B2B Specializations</h2>
+                <div class="w-20 h-1.5 bg-gold-metallic mx-auto rounded-full"></div>
+                <p class="mt-6 text-slate-600 max-w-2xl mx-auto">Focused outbound strategies designed to get your brand in front of the right decision makers at the right time.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Cold Email -->
+                <div class="glass-card p-8 rounded-2xl">
+                    <div class="w-14 h-14 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="mail"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Email Marketing & Outreach</h3>
+                    <ul class="text-slate-600 space-y-2 text-sm">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Cold Email Campaign Setup</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Email Campaign Management</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Email Newsletter Setup</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> High Deliverability Tech Stack</li>
+                    </ul>
+                </div>
+
+                <!-- LinkedIn -->
+                <div class="glass-card p-8 rounded-2xl">
+                    <div class="w-14 h-14 bg-blue-50 text-blue-700 rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="linkedin"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">LinkedIn Lead Gen</h3>
+                    <ul class="text-slate-600 space-y-2 text-sm">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> LinkedIn Outreach Management</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Profile Optimization</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Social Selling Frameworks</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> SaaS Specific Targeting</li>
+                    </ul>
+                </div>
+
+                <!-- Data -->
+                <div class="glass-card p-8 rounded-2xl">
+                    <div class="w-14 h-14 bg-gold-50 text-[#B38728] rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="database"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Prospect Research</h3>
+                    <ul class="text-slate-600 space-y-2 text-sm">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Prospect List Building</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Decision Maker Data Scraping</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Lead Enrichment & Verification</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500"></i> Niche Audience Segmenting</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-16 bg-slate-900 rounded-3xl p-8 md:p-12 text-white relative overflow-hidden">
+                <div class="relative z-10 grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-2xl md:text-3xl font-bold mb-4 text-white">Digital Marketing & SEO</h3>
+                        <p class="text-slate-300 mb-6">Beyond outbound, we optimize your digital presence to ensure when prospects find you, they convert. Our data-driven strategies help you scale faster.</p>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="bg-slate-800 px-4 py-2 rounded-full text-sm border border-slate-700">Search Engine Optimization</span>
+                            <span class="bg-slate-800 px-4 py-2 rounded-full text-sm border border-slate-700">Online Lead Generation</span>
+                            <span class="bg-slate-800 px-4 py-2 rounded-full text-sm border border-slate-700">SaaS Growth Marketing</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-center md:justify-end">
+                        <div class="bg-white/10 p-4 rounded-2xl backdrop-blur-sm border border-white/20">
+                            <img src="1773481818908.jpg" alt="Logo" class="h-40 w-auto opacity-90">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="about" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-6">Your Partner in <span class="text-[#B38728]">B2B Growth</span></h2>
+                    <p class="text-lg text-slate-600 mb-6 leading-relaxed">
+                        At Lead Growth Marketing, we don't just send emails; we build relationships. We specialize in helping businesses generate qualified leads and grow their sales pipeline through high-quality outbound systems.
+                    </p>
+                    <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                        Our strategies help startups and service-based businesses connect with the right decision-makers. We focus on delivering high-quality leads that help businesses scale faster and increase revenue.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="flex gap-3">
+                            <div class="mt-1"><i data-lucide="target" class="w-5 h-5 text-[#B38728]"></i></div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Targeted Focus</h4>
+                                <p class="text-sm text-slate-500">We only reach out to your ideal customer profile.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <div class="mt-1"><i data-lucide="trending-up" class="w-5 h-5 text-[#B38728]"></i></div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Scalable Systems</h4>
+                                <p class="text-sm text-slate-500">Our lead gen engines are built to grow with you.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="aspect-square bg-white rounded-3xl shadow-2xl p-8 flex items-center justify-center">
+                        <div class="text-center">
+                            <div class="mb-6 flex justify-center">
+                                <div class="w-24 h-24 bg-gold-metallic rounded-full flex items-center justify-center text-white
+
+
+Get Microsoft OneNote: https://aka.ms/GetOneNoteMobile
